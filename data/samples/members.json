@@ -1,0 +1,19 @@
+﻿{
+  "_id": {"$oid": "6720f3b891b2c3d4e5f60c01"},
+  "fullName": "Aigerim Nurlanovna",
+  "email": "aigerim.n@example.kz",
+  "membershipType": "student",
+  "status": "active",
+  "joinedAt": {"$date": "2023-09-01T00:00:00Z"},
+  "activeLoans": [
+    {
+      "loanId": {"$oid": "6720f3b891b2c3d4e5f60d01"},
+      "bookId": {"$oid": "6720f3b891b2c3d4e5f60b01"},
+      "bookTitle": "Clean Code",
+      "copyBarcode": "LIB-000123-02",
+      "dueDate": {"$date": "2024-12-10T10:15:00Z"}
+    }
+  ],
+  "activeReservations": [],
+  "stats": {"totalLoans": 14, "overdueCount": 1, "finesOwed": 0}
+}
