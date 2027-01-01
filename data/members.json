@@ -1,0 +1,1132 @@
+[
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000001"
+    },
+    "fullName": "Nurlan Akhmetov",
+    "email": "nurlan.akhmetov.1@astanait.edu.kz",
+    "membershipType": "staff",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2025-06-06T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d40400008a"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000001"
+        },
+        "bookTitle": "Clean Code",
+        "copyBarcode": "LIB-000001-04",
+        "dueDate": {
+          "$date": "2026-11-28T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [],
+    "stats": {
+      "totalLoans": 5,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000002"
+    },
+    "fullName": "Dias Kassymov",
+    "email": "dias.kassymov.2@astanait.edu.kz",
+    "membershipType": "staff",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2025-11-09T10:00:00Z"
+    },
+    "activeLoans": [],
+    "activeReservations": [],
+    "stats": {
+      "totalLoans": 2,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000003"
+    },
+    "fullName": "Madina Akhmetov",
+    "email": "madina.akhmetov.3@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2025-08-22T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d40400008b"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d40100000f"
+        },
+        "bookTitle": "Structure and Interpretation",
+        "copyBarcode": "LIB-000015-01",
+        "dueDate": {
+          "$date": "2026-09-05T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d405000066"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000014"
+        },
+        "bookTitle": "Computer Organization and Design",
+        "position": 2
+      },
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d40500006f"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000005"
+        },
+        "bookTitle": "MongoDB: The Definitive Guide",
+        "position": 5
+      }
+    ],
+    "stats": {
+      "totalLoans": 6,
+      "overdueCount": 1,
+      "finesOwed": 500
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000004"
+    },
+    "fullName": "Alisher Nurlanov",
+    "email": "alisher.nurlanov.4@astanait.edu.kz",
+    "membershipType": "staff",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2026-04-04T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d40400007a"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000010"
+        },
+        "bookTitle": "Refactoring",
+        "copyBarcode": "LIB-000016-02",
+        "dueDate": {
+          "$date": "2026-12-27T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d40500006b"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000001"
+        },
+        "bookTitle": "Clean Code",
+        "position": 4
+      }
+    ],
+    "stats": {
+      "totalLoans": 3,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000005"
+    },
+    "fullName": "Kamila Nurlanov",
+    "email": "kamila.nurlanov.5@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2025-05-29T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d404000079"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000002"
+        },
+        "bookTitle": "Designing Data-Intensive Applications",
+        "copyBarcode": "LIB-000002-05",
+        "dueDate": {
+          "$date": "2026-10-22T10:00:00Z"
+        }
+      },
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d404000096"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000004"
+        },
+        "bookTitle": "The Pragmatic Programmer",
+        "copyBarcode": "LIB-000004-05",
+        "dueDate": {
+          "$date": "2026-11-05T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d405000075"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000002"
+        },
+        "bookTitle": "Designing Data-Intensive Applications",
+        "position": 1
+      }
+    ],
+    "stats": {
+      "totalLoans": 6,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000006"
+    },
+    "fullName": "Aruzhan Kassymov",
+    "email": "aruzhan.kassymov.6@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2026-08-18T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d404000094"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000008"
+        },
+        "bookTitle": "Operating Systems: Three Easy Pieces",
+        "copyBarcode": "LIB-000008-01",
+        "dueDate": {
+          "$date": "2026-11-20T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [],
+    "stats": {
+      "totalLoans": 6,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000007"
+    },
+    "fullName": "Madina Serikov",
+    "email": "madina.serikov.7@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2025-09-07T10:00:00Z"
+    },
+    "activeLoans": [],
+    "activeReservations": [],
+    "stats": {
+      "totalLoans": 1,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000008"
+    },
+    "fullName": "Kamila Serikov",
+    "email": "kamila.serikov.8@astanait.edu.kz",
+    "membershipType": "staff",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2025-08-20T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d404000086"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000002"
+        },
+        "bookTitle": "Designing Data-Intensive Applications",
+        "copyBarcode": "LIB-000002-04",
+        "dueDate": {
+          "$date": "2026-09-20T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [],
+    "stats": {
+      "totalLoans": 5,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000009"
+    },
+    "fullName": "Alisher Akhmetov",
+    "email": "alisher.akhmetov.9@astanait.edu.kz",
+    "membershipType": "faculty",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2025-05-20T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d404000082"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000003"
+        },
+        "bookTitle": "Introduction to Algorithms",
+        "copyBarcode": "LIB-000003-05",
+        "dueDate": {
+          "$date": "2027-01-03T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [],
+    "stats": {
+      "totalLoans": 9,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40300000a"
+    },
+    "fullName": "Sanzhar Akhmetov",
+    "email": "sanzhar.akhmetov.10@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2025-12-20T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d404000092"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000003"
+        },
+        "bookTitle": "Introduction to Algorithms",
+        "copyBarcode": "LIB-000003-01",
+        "dueDate": {
+          "$date": "2026-10-04T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d405000069"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000003"
+        },
+        "bookTitle": "Introduction to Algorithms",
+        "position": 4
+      },
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d405000073"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000001"
+        },
+        "bookTitle": "Clean Code",
+        "position": 2
+      }
+    ],
+    "stats": {
+      "totalLoans": 5,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40300000b"
+    },
+    "fullName": "Dana Ospanov",
+    "email": "dana.ospanov.11@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2025-05-29T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d404000084"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000005"
+        },
+        "bookTitle": "MongoDB: The Definitive Guide",
+        "copyBarcode": "LIB-000005-03",
+        "dueDate": {
+          "$date": "2026-08-15T10:00:00Z"
+        }
+      },
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d40400008d"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d40100000f"
+        },
+        "bookTitle": "Structure and Interpretation",
+        "copyBarcode": "LIB-000015-02",
+        "dueDate": {
+          "$date": "2026-07-27T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [],
+    "stats": {
+      "totalLoans": 5,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40300000c"
+    },
+    "fullName": "Sanzhar Tolegen",
+    "email": "sanzhar.tolegen.12@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2026-02-24T10:00:00Z"
+    },
+    "activeLoans": [],
+    "activeReservations": [],
+    "stats": {
+      "totalLoans": 3,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40300000d"
+    },
+    "fullName": "Aruzhan Mukashev",
+    "email": "aruzhan.mukashev.13@astanait.edu.kz",
+    "membershipType": "staff",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2026-01-28T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d40400008c"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000003"
+        },
+        "bookTitle": "Introduction to Algorithms",
+        "copyBarcode": "LIB-000003-06",
+        "dueDate": {
+          "$date": "2026-07-21T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [],
+    "stats": {
+      "totalLoans": 7,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40300000e"
+    },
+    "fullName": "Dias Tolegen",
+    "email": "dias.tolegen.14@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2026-08-15T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d40400007c"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000005"
+        },
+        "bookTitle": "MongoDB: The Definitive Guide",
+        "copyBarcode": "LIB-000005-05",
+        "dueDate": {
+          "$date": "2026-12-11T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d405000072"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000005"
+        },
+        "bookTitle": "MongoDB: The Definitive Guide",
+        "position": 3
+      }
+    ],
+    "stats": {
+      "totalLoans": 6,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40300000f"
+    },
+    "fullName": "Aruzhan Nurlanov",
+    "email": "aruzhan.nurlanov.15@astanait.edu.kz",
+    "membershipType": "staff",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2025-12-07T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d40400007d"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000014"
+        },
+        "bookTitle": "Computer Organization and Design",
+        "copyBarcode": "LIB-000020-01",
+        "dueDate": {
+          "$date": "2026-12-04T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d405000065"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000012"
+        },
+        "bookTitle": "Deep Learning",
+        "position": 3
+      }
+    ],
+    "stats": {
+      "totalLoans": 5,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000010"
+    },
+    "fullName": "Madina Tolegen",
+    "email": "madina.tolegen.16@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2026-08-11T10:00:00Z"
+    },
+    "activeLoans": [],
+    "activeReservations": [],
+    "stats": {
+      "totalLoans": 6,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000011"
+    },
+    "fullName": "Aigerim Tolegen",
+    "email": "aigerim.tolegen.17@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2025-06-10T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d404000093"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000004"
+        },
+        "bookTitle": "The Pragmatic Programmer",
+        "copyBarcode": "LIB-000004-02",
+        "dueDate": {
+          "$date": "2026-09-20T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [],
+    "stats": {
+      "totalLoans": 2,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000012"
+    },
+    "fullName": "Aigerim Bekov",
+    "email": "aigerim.bekov.18@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2025-12-27T10:00:00Z"
+    },
+    "activeLoans": [],
+    "activeReservations": [],
+    "stats": {
+      "totalLoans": 9,
+      "overdueCount": 2,
+      "finesOwed": 1000
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000013"
+    },
+    "fullName": "Madina Kassymov",
+    "email": "madina.kassymov.19@astanait.edu.kz",
+    "membershipType": "faculty",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2026-05-30T10:00:00Z"
+    },
+    "activeLoans": [],
+    "activeReservations": [],
+    "stats": {
+      "totalLoans": 1,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000014"
+    },
+    "fullName": "Sanzhar Akhmetov",
+    "email": "sanzhar.akhmetov.20@astanait.edu.kz",
+    "membershipType": "staff",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2025-11-25T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d404000095"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000005"
+        },
+        "bookTitle": "MongoDB: The Definitive Guide",
+        "copyBarcode": "LIB-000005-04",
+        "dueDate": {
+          "$date": "2026-07-13T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d405000068"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000004"
+        },
+        "bookTitle": "The Pragmatic Programmer",
+        "position": 3
+      }
+    ],
+    "stats": {
+      "totalLoans": 5,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000015"
+    },
+    "fullName": "Kamila Tolegen",
+    "email": "kamila.tolegen.21@astanait.edu.kz",
+    "membershipType": "faculty",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2025-07-30T10:00:00Z"
+    },
+    "activeLoans": [],
+    "activeReservations": [
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d40500006e"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000003"
+        },
+        "bookTitle": "Introduction to Algorithms",
+        "position": 2
+      }
+    ],
+    "stats": {
+      "totalLoans": 6,
+      "overdueCount": 1,
+      "finesOwed": 500
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000016"
+    },
+    "fullName": "Timur Tolegen",
+    "email": "timur.tolegen.22@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2026-07-29T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d40400008f"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000001"
+        },
+        "bookTitle": "Clean Code",
+        "copyBarcode": "LIB-000001-06",
+        "dueDate": {
+          "$date": "2026-10-22T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d40500006a"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000008"
+        },
+        "bookTitle": "Operating Systems: Three Easy Pieces",
+        "position": 3
+      },
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d40500006d"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000001"
+        },
+        "bookTitle": "Clean Code",
+        "position": 3
+      }
+    ],
+    "stats": {
+      "totalLoans": 4,
+      "overdueCount": 1,
+      "finesOwed": 500
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000017"
+    },
+    "fullName": "Timur Bekov",
+    "email": "timur.bekov.23@astanait.edu.kz",
+    "membershipType": "faculty",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2026-02-18T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d40400007b"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000005"
+        },
+        "bookTitle": "MongoDB: The Definitive Guide",
+        "copyBarcode": "LIB-000005-02",
+        "dueDate": {
+          "$date": "2026-11-24T10:00:00Z"
+        }
+      },
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d404000087"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000003"
+        },
+        "bookTitle": "Introduction to Algorithms",
+        "copyBarcode": "LIB-000003-04",
+        "dueDate": {
+          "$date": "2026-09-28T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d405000067"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000001"
+        },
+        "bookTitle": "Clean Code",
+        "position": 4
+      }
+    ],
+    "stats": {
+      "totalLoans": 4,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000018"
+    },
+    "fullName": "Kamila Nurlanov",
+    "email": "kamila.nurlanov.24@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2026-08-16T10:00:00Z"
+    },
+    "activeLoans": [],
+    "activeReservations": [
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d40500006c"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000002"
+        },
+        "bookTitle": "Designing Data-Intensive Applications",
+        "position": 3
+      }
+    ],
+    "stats": {
+      "totalLoans": 5,
+      "overdueCount": 1,
+      "finesOwed": 500
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d403000019"
+    },
+    "fullName": "Timur Bekov",
+    "email": "timur.bekov.25@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2026-05-12T10:00:00Z"
+    },
+    "activeLoans": [],
+    "activeReservations": [
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d405000074"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000003"
+        },
+        "bookTitle": "Introduction to Algorithms",
+        "position": 2
+      }
+    ],
+    "stats": {
+      "totalLoans": 5,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40300001a"
+    },
+    "fullName": "Madina Tolegen",
+    "email": "madina.tolegen.26@astanait.edu.kz",
+    "membershipType": "staff",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2026-01-30T10:00:00Z"
+    },
+    "activeLoans": [],
+    "activeReservations": [
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d405000070"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000003"
+        },
+        "bookTitle": "Introduction to Algorithms",
+        "position": 2
+      },
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d405000076"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000003"
+        },
+        "bookTitle": "Introduction to Algorithms",
+        "position": 5
+      }
+    ],
+    "stats": {
+      "totalLoans": 3,
+      "overdueCount": 1,
+      "finesOwed": 500
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40300001b"
+    },
+    "fullName": "Alisher Ospanov",
+    "email": "alisher.ospanov.27@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2026-04-27T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d40400007f"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000009"
+        },
+        "bookTitle": "Computer Networks",
+        "copyBarcode": "LIB-000009-02",
+        "dueDate": {
+          "$date": "2026-09-02T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d405000071"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000005"
+        },
+        "bookTitle": "MongoDB: The Definitive Guide",
+        "position": 1
+      },
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d405000077"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000008"
+        },
+        "bookTitle": "Operating Systems: Three Easy Pieces",
+        "position": 1
+      }
+    ],
+    "stats": {
+      "totalLoans": 4,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40300001c"
+    },
+    "fullName": "Kamila Tolegen",
+    "email": "kamila.tolegen.28@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2026-02-02T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d404000083"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d40100000a"
+        },
+        "bookTitle": "Abai Zholy",
+        "copyBarcode": "LIB-000010-02",
+        "dueDate": {
+          "$date": "2026-11-26T10:00:00Z"
+        }
+      },
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d404000085"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000004"
+        },
+        "bookTitle": "The Pragmatic Programmer",
+        "copyBarcode": "LIB-000004-03",
+        "dueDate": {
+          "$date": "2026-11-16T10:00:00Z"
+        }
+      },
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d404000089"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000013"
+        },
+        "bookTitle": "Code Complete",
+        "copyBarcode": "LIB-000019-02",
+        "dueDate": {
+          "$date": "2026-12-09T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [],
+    "stats": {
+      "totalLoans": 10,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40300001d"
+    },
+    "fullName": "Sanzhar Serikov",
+    "email": "sanzhar.serikov.29@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2025-10-18T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d404000091"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000002"
+        },
+        "bookTitle": "Designing Data-Intensive Applications",
+        "copyBarcode": "LIB-000002-03",
+        "dueDate": {
+          "$date": "2026-12-27T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [
+      {
+        "reservationId": {
+          "$oid": "6720f3b891b2c3d405000078"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d401000005"
+        },
+        "bookTitle": "MongoDB: The Definitive Guide",
+        "position": 5
+      }
+    ],
+    "stats": {
+      "totalLoans": 5,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40300001e"
+    },
+    "fullName": "Sanzhar Nurlanov",
+    "email": "sanzhar.nurlanov.30@astanait.edu.kz",
+    "membershipType": "student",
+    "status": "active",
+    "joinedAt": {
+      "$date": "2025-05-30T10:00:00Z"
+    },
+    "activeLoans": [
+      {
+        "loanId": {
+          "$oid": "6720f3b891b2c3d40400007e"
+        },
+        "bookId": {
+          "$oid": "6720f3b891b2c3d40100000e"
+        },
+        "bookTitle": "System Design Interview",
+        "copyBarcode": "LIB-000014-02",
+        "dueDate": {
+          "$date": "2026-10-21T10:00:00Z"
+        }
+      }
+    ],
+    "activeReservations": [],
+    "stats": {
+      "totalLoans": 7,
+      "overdueCount": 0,
+      "finesOwed": 0
+    }
+  }
+]

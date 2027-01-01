@@ -1,0 +1,3988 @@
+[
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000001"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000b"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000029"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000006"
+    },
+    "bookTitle": "Grokking Algorithms",
+    "copyBarcode": "LIB-000011-01",
+    "borrowedAt": {
+      "$date": "2026-09-01T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-21T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-19T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000002"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000a"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001d"
+    },
+    "bookTitle": "Designing Data-Intensive Applications",
+    "copyBarcode": "LIB-000002-04",
+    "borrowedAt": {
+      "$date": "2026-11-29T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-19T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-12-07T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000003"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000004"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000009"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-04",
+    "borrowedAt": {
+      "$date": "2026-08-20T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-09T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-01T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000004"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000008"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000024"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000005"
+    },
+    "bookTitle": "Operating Systems: Three Easy Pieces",
+    "copyBarcode": "LIB-000008-02",
+    "borrowedAt": {
+      "$date": "2026-10-27T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-16T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-08T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000005"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000013"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000039"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000018"
+    },
+    "bookTitle": "Code Complete",
+    "copyBarcode": "LIB-000019-01",
+    "borrowedAt": {
+      "$date": "2026-09-25T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-15T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-29T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000006"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001d"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001e"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-05",
+    "borrowedAt": {
+      "$date": "2026-08-01T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-21T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-09T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000007"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000013"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000039"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001c"
+    },
+    "bookTitle": "Code Complete",
+    "copyBarcode": "LIB-000019-01",
+    "borrowedAt": {
+      "$date": "2026-10-28T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-17T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-02T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000008"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000002"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000d"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-02",
+    "borrowedAt": {
+      "$date": "2026-11-14T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-04T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-24T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000009"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001d"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000003"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-05",
+    "borrowedAt": {
+      "$date": "2026-08-29T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-18T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-17T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400000a"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000012"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000037"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000016"
+    },
+    "bookTitle": "Deep Learning",
+    "copyBarcode": "LIB-000018-01",
+    "borrowedAt": {
+      "$date": "2026-09-25T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-15T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-05T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400000b"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000018"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000015"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-06",
+    "borrowedAt": {
+      "$date": "2026-09-29T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-19T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-16T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400000c"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000012"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000037"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000001"
+    },
+    "bookTitle": "Deep Learning",
+    "copyBarcode": "LIB-000018-01",
+    "borrowedAt": {
+      "$date": "2026-08-19T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-08T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-25T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400000d"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001d"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000009"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-05",
+    "borrowedAt": {
+      "$date": "2026-11-11T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-01T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-25T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400000e"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000010"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000034"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000a"
+    },
+    "bookTitle": "Refactoring",
+    "copyBarcode": "LIB-000016-02",
+    "borrowedAt": {
+      "$date": "2026-11-04T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-24T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-21T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400000f"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000009"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000025"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000016"
+    },
+    "bookTitle": "Computer Networks",
+    "copyBarcode": "LIB-000009-01",
+    "borrowedAt": {
+      "$date": "2026-07-26T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-15T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "overdue",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000010"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000012"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000037"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001d"
+    },
+    "bookTitle": "Deep Learning",
+    "copyBarcode": "LIB-000018-01",
+    "borrowedAt": {
+      "$date": "2026-11-10T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-30T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-21T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000011"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000010"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000033"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000009"
+    },
+    "bookTitle": "Refactoring",
+    "copyBarcode": "LIB-000016-01",
+    "borrowedAt": {
+      "$date": "2026-10-03T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-23T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-12T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000012"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000012"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000015"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-06",
+    "borrowedAt": {
+      "$date": "2026-10-08T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-28T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-27T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000013"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000d"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000003"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-01",
+    "borrowedAt": {
+      "$date": "2026-07-05T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-07-25T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-07-21T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000014"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000003"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000019"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-03",
+    "borrowedAt": {
+      "$date": "2026-11-11T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-01T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-22T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000015"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000a"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000028"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000012"
+    },
+    "bookTitle": "Abai Zholy",
+    "copyBarcode": "LIB-000010-02",
+    "borrowedAt": {
+      "$date": "2026-12-12T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2027-01-01T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-12-18T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000016"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000012"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000037"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000012"
+    },
+    "bookTitle": "Deep Learning",
+    "copyBarcode": "LIB-000018-01",
+    "borrowedAt": {
+      "$date": "2026-12-05T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-25T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-12-19T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000017"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001c"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000005"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-04",
+    "borrowedAt": {
+      "$date": "2026-12-04T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-24T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-12-16T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000018"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000010"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000033"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001d"
+    },
+    "bookTitle": "Refactoring",
+    "copyBarcode": "LIB-000016-01",
+    "borrowedAt": {
+      "$date": "2026-09-14T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-04T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-23T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000019"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000007"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000c"
+    },
+    "bookTitle": "Designing Data-Intensive Applications",
+    "copyBarcode": "LIB-000002-01",
+    "borrowedAt": {
+      "$date": "2026-07-24T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-13T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-09T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400001a"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000a"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000027"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001c"
+    },
+    "bookTitle": "Abai Zholy",
+    "copyBarcode": "LIB-000010-01",
+    "borrowedAt": {
+      "$date": "2026-11-03T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-23T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-11T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400001b"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000006"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001e"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-06",
+    "borrowedAt": {
+      "$date": "2026-09-20T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-10T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-06T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400001c"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000f"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000031"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000009"
+    },
+    "bookTitle": "Structure and Interpretation",
+    "copyBarcode": "LIB-000015-01",
+    "borrowedAt": {
+      "$date": "2026-11-04T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-24T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-10T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400001d"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000f"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000032"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000008"
+    },
+    "bookTitle": "Structure and Interpretation",
+    "copyBarcode": "LIB-000015-02",
+    "borrowedAt": {
+      "$date": "2026-10-24T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-13T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-10T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400001e"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000e"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000008"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-02",
+    "borrowedAt": {
+      "$date": "2026-12-08T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-28T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-12-17T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400001f"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000d"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000019"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-01",
+    "borrowedAt": {
+      "$date": "2026-10-04T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-24T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-18T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000020"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001e"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001b"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-06",
+    "borrowedAt": {
+      "$date": "2026-07-30T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-19T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-12T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000021"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000003"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000006"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-03",
+    "borrowedAt": {
+      "$date": "2026-07-19T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-08T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-07-30T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000022"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000004"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000c"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-04",
+    "borrowedAt": {
+      "$date": "2026-09-25T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-15T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-11T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000023"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000014"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200003b"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000d"
+    },
+    "bookTitle": "Computer Organization and Design",
+    "copyBarcode": "LIB-000020-01",
+    "borrowedAt": {
+      "$date": "2026-07-20T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-09T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-07-29T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000024"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000004"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000001"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-04",
+    "borrowedAt": {
+      "$date": "2026-08-03T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-23T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-12T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000025"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000018"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001e"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-06",
+    "borrowedAt": {
+      "$date": "2026-09-21T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-11T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-04T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000026"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000e"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000030"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000011"
+    },
+    "bookTitle": "System Design Interview",
+    "copyBarcode": "LIB-000014-02",
+    "borrowedAt": {
+      "$date": "2026-09-26T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-16T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-12T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000027"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000015"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000012"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-03",
+    "borrowedAt": {
+      "$date": "2026-11-12T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-02T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-21T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000028"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000007"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000022"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000016"
+    },
+    "bookTitle": "Clean Architecture",
+    "copyBarcode": "LIB-000007-02",
+    "borrowedAt": {
+      "$date": "2026-10-31T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-20T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-12T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000029"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000019"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000a"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-01",
+    "borrowedAt": {
+      "$date": "2026-10-02T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-22T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-11T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400002a"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000c"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200002c"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000f"
+    },
+    "bookTitle": "Effective Java",
+    "copyBarcode": "LIB-000012-02",
+    "borrowedAt": {
+      "$date": "2026-08-23T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-12T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-09T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400002b"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000a"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001a"
+    },
+    "bookTitle": "Designing Data-Intensive Applications",
+    "copyBarcode": "LIB-000002-04",
+    "borrowedAt": {
+      "$date": "2026-11-01T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-21T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-06T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400002c"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001e"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000014"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-06",
+    "borrowedAt": {
+      "$date": "2026-09-20T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-10T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-25T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400002d"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000007"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000021"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001a"
+    },
+    "bookTitle": "Clean Architecture",
+    "copyBarcode": "LIB-000007-01",
+    "borrowedAt": {
+      "$date": "2026-10-25T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-14T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "overdue",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400002e"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000002"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000010"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-02",
+    "borrowedAt": {
+      "$date": "2026-07-11T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-07-31T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-07-16T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400002f"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000018"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000013"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-06",
+    "borrowedAt": {
+      "$date": "2026-10-26T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-15T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-10T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000030"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000014"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000015"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-02",
+    "borrowedAt": {
+      "$date": "2026-06-21T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-07-11T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-06-24T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000031"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000c"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200002b"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000006"
+    },
+    "bookTitle": "Effective Java",
+    "copyBarcode": "LIB-000012-01",
+    "borrowedAt": {
+      "$date": "2026-06-19T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-07-09T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-07-08T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000032"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000002"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001e"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-02",
+    "borrowedAt": {
+      "$date": "2026-11-13T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-03T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-30T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000033"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000d"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200002e"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000019"
+    },
+    "bookTitle": "Learning Go",
+    "copyBarcode": "LIB-000013-02",
+    "borrowedAt": {
+      "$date": "2026-08-23T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-12T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-11T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000034"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000e"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000030"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001d"
+    },
+    "bookTitle": "System Design Interview",
+    "copyBarcode": "LIB-000014-02",
+    "borrowedAt": {
+      "$date": "2026-11-04T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-24T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-22T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000035"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000e"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001b"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-02",
+    "borrowedAt": {
+      "$date": "2026-07-04T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-07-24T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-07-15T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000036"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000014"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000009"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-02",
+    "borrowedAt": {
+      "$date": "2026-08-24T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-13T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-29T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000037"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000f"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000b"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-03",
+    "borrowedAt": {
+      "$date": "2026-09-24T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-14T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-29T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000038"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000a"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000017"
+    },
+    "bookTitle": "Designing Data-Intensive Applications",
+    "copyBarcode": "LIB-000002-04",
+    "borrowedAt": {
+      "$date": "2026-11-05T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-25T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-14T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000039"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000015"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000012"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-03",
+    "borrowedAt": {
+      "$date": "2026-08-17T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-06T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-02T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400003a"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000a"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000d"
+    },
+    "bookTitle": "Designing Data-Intensive Applications",
+    "copyBarcode": "LIB-000002-04",
+    "borrowedAt": {
+      "$date": "2026-07-18T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-07T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-07-21T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400003b"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000013"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000c"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-01",
+    "borrowedAt": {
+      "$date": "2026-09-29T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-19T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-14T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400003c"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001e"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000012"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-06",
+    "borrowedAt": {
+      "$date": "2026-07-13T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-02T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "overdue",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400003d"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000015"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000e"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-03",
+    "borrowedAt": {
+      "$date": "2026-08-12T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-01T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-15T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400003e"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000012"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001a"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-06",
+    "borrowedAt": {
+      "$date": "2026-09-02T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-22T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-10T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400003f"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000011"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000035"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001e"
+    },
+    "bookTitle": "Artificial Intelligence: A Modern Approach",
+    "copyBarcode": "LIB-000017-01",
+    "borrowedAt": {
+      "$date": "2026-09-05T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-25T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-08T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000040"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000006"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001f"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001c"
+    },
+    "bookTitle": "Database Internals",
+    "copyBarcode": "LIB-000006-01",
+    "borrowedAt": {
+      "$date": "2026-08-18T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-07T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-26T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000041"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000f"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000007"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-03",
+    "borrowedAt": {
+      "$date": "2026-08-20T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-09T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-02T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000042"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000b"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200002a"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000009"
+    },
+    "bookTitle": "Grokking Algorithms",
+    "copyBarcode": "LIB-000011-02",
+    "borrowedAt": {
+      "$date": "2026-08-29T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-18T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-09T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000043"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000018"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000012"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-06",
+    "borrowedAt": {
+      "$date": "2026-12-01T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-21T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-12-15T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000044"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000007"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000021"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000019"
+    },
+    "bookTitle": "Clean Architecture",
+    "copyBarcode": "LIB-000007-01",
+    "borrowedAt": {
+      "$date": "2026-12-07T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-27T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-12-17T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000045"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000e"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200002f"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000008"
+    },
+    "bookTitle": "System Design Interview",
+    "copyBarcode": "LIB-000014-01",
+    "borrowedAt": {
+      "$date": "2026-11-12T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-02T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-30T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000046"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000002"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000f"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-02",
+    "borrowedAt": {
+      "$date": "2026-06-18T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-07-08T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-06-29T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000047"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000b"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000018"
+    },
+    "bookTitle": "Designing Data-Intensive Applications",
+    "copyBarcode": "LIB-000002-05",
+    "borrowedAt": {
+      "$date": "2026-11-15T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-05T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-23T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000048"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000001"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001e"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-01",
+    "borrowedAt": {
+      "$date": "2026-09-26T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-16T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-11T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000049"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000012"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000037"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000003"
+    },
+    "bookTitle": "Deep Learning",
+    "copyBarcode": "LIB-000018-01",
+    "borrowedAt": {
+      "$date": "2026-07-16T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-05T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-07-26T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400004a"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000008"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000024"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001c"
+    },
+    "bookTitle": "Operating Systems: Three Easy Pieces",
+    "copyBarcode": "LIB-000008-02",
+    "borrowedAt": {
+      "$date": "2026-06-22T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-07-12T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-06-28T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400004b"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000c"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200002c"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000012"
+    },
+    "bookTitle": "Effective Java",
+    "copyBarcode": "LIB-000012-02",
+    "borrowedAt": {
+      "$date": "2026-08-27T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-16T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "overdue",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400004c"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000011"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000015"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-05",
+    "borrowedAt": {
+      "$date": "2026-09-18T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-08T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-21T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400004d"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000d"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200002d"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000e"
+    },
+    "bookTitle": "Learning Go",
+    "copyBarcode": "LIB-000013-01",
+    "borrowedAt": {
+      "$date": "2026-09-13T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-03T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-30T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400004e"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000008"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000018"
+    },
+    "bookTitle": "Designing Data-Intensive Applications",
+    "copyBarcode": "LIB-000002-02",
+    "borrowedAt": {
+      "$date": "2026-08-03T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-23T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-14T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400004f"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000d"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200002e"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000f"
+    },
+    "bookTitle": "Learning Go",
+    "copyBarcode": "LIB-000013-02",
+    "borrowedAt": {
+      "$date": "2026-08-25T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-14T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-05T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000050"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000f"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000031"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000009"
+    },
+    "bookTitle": "Structure and Interpretation",
+    "copyBarcode": "LIB-000015-01",
+    "borrowedAt": {
+      "$date": "2026-08-21T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-10T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-31T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000051"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001e"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000d"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-06",
+    "borrowedAt": {
+      "$date": "2026-09-19T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-09T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-22T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000052"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000f"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000031"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000010"
+    },
+    "bookTitle": "Structure and Interpretation",
+    "copyBarcode": "LIB-000015-01",
+    "borrowedAt": {
+      "$date": "2026-10-21T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-10T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-04T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000053"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000011"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000017"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-05",
+    "borrowedAt": {
+      "$date": "2026-10-05T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-25T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-08T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000054"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000012"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000037"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000008"
+    },
+    "bookTitle": "Deep Learning",
+    "copyBarcode": "LIB-000018-01",
+    "borrowedAt": {
+      "$date": "2026-09-01T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-21T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-19T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000055"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000b"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200002a"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000015"
+    },
+    "bookTitle": "Grokking Algorithms",
+    "copyBarcode": "LIB-000011-02",
+    "borrowedAt": {
+      "$date": "2026-08-11T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-31T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-28T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000056"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000002"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000d"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-02",
+    "borrowedAt": {
+      "$date": "2026-06-20T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-07-10T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-06-30T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000057"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000007"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000022"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000010"
+    },
+    "bookTitle": "Clean Architecture",
+    "copyBarcode": "LIB-000007-02",
+    "borrowedAt": {
+      "$date": "2026-07-26T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-15T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-14T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000058"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000018"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000012"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-06",
+    "borrowedAt": {
+      "$date": "2026-09-21T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-11T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-05T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000059"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000015"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000009"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-03",
+    "borrowedAt": {
+      "$date": "2026-10-16T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-05T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-22T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400005a"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000007"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000018"
+    },
+    "bookTitle": "Designing Data-Intensive Applications",
+    "copyBarcode": "LIB-000002-01",
+    "borrowedAt": {
+      "$date": "2026-07-30T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-19T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "overdue",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400005b"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000008"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000018"
+    },
+    "bookTitle": "Designing Data-Intensive Applications",
+    "copyBarcode": "LIB-000002-02",
+    "borrowedAt": {
+      "$date": "2026-08-13T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-02T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-24T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400005c"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001d"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000014"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-05",
+    "borrowedAt": {
+      "$date": "2026-10-03T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-23T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-09T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400005d"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000f"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000006"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-03",
+    "borrowedAt": {
+      "$date": "2026-09-28T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-18T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-01T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400005e"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001b"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000002"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-03",
+    "borrowedAt": {
+      "$date": "2026-12-01T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-21T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-12-13T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400005f"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000012"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000038"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000004"
+    },
+    "bookTitle": "Deep Learning",
+    "copyBarcode": "LIB-000018-02",
+    "borrowedAt": {
+      "$date": "2026-12-11T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-31T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-12-23T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000060"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000015"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000006"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-03",
+    "borrowedAt": {
+      "$date": "2026-12-01T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-21T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-12-12T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000061"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000001"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000d"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-01",
+    "borrowedAt": {
+      "$date": "2026-08-11T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-31T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-16T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000062"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000006"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001f"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000005"
+    },
+    "bookTitle": "Database Internals",
+    "copyBarcode": "LIB-000006-01",
+    "borrowedAt": {
+      "$date": "2026-11-06T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-26T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-18T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000063"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000014"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200003b"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000012"
+    },
+    "bookTitle": "Computer Organization and Design",
+    "copyBarcode": "LIB-000020-01",
+    "borrowedAt": {
+      "$date": "2026-08-30T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-19T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-09T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000064"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000016"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000a"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-04",
+    "borrowedAt": {
+      "$date": "2026-07-17T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-06T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-02T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000065"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000019"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000014"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-01",
+    "borrowedAt": {
+      "$date": "2026-11-19T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-09T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-28T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000066"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000c"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000003"
+    },
+    "bookTitle": "Designing Data-Intensive Applications",
+    "copyBarcode": "LIB-000002-06",
+    "borrowedAt": {
+      "$date": "2026-11-04T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-24T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-14T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000067"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001a"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000001"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-02",
+    "borrowedAt": {
+      "$date": "2026-09-01T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-21T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-18T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000068"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001b"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000002"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-03",
+    "borrowedAt": {
+      "$date": "2026-10-16T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-05T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-28T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000069"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000010"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000003"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-04",
+    "borrowedAt": {
+      "$date": "2026-06-22T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-07-12T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "overdue",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400006a"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000011"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000035"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000e"
+    },
+    "bookTitle": "Artificial Intelligence: A Modern Approach",
+    "copyBarcode": "LIB-000017-01",
+    "borrowedAt": {
+      "$date": "2026-11-15T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-05T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-25T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400006b"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000009"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001b"
+    },
+    "bookTitle": "Designing Data-Intensive Applications",
+    "copyBarcode": "LIB-000002-03",
+    "borrowedAt": {
+      "$date": "2026-11-08T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-28T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-13T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400006c"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000009"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000014"
+    },
+    "bookTitle": "Designing Data-Intensive Applications",
+    "copyBarcode": "LIB-000002-03",
+    "borrowedAt": {
+      "$date": "2026-07-22T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-11T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-03T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400006d"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000006"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000a"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-06",
+    "borrowedAt": {
+      "$date": "2026-06-18T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-07-08T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-07-03T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400006e"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001c"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000f"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-04",
+    "borrowedAt": {
+      "$date": "2026-11-24T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-14T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-11-28T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400006f"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000a"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000028"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000001"
+    },
+    "bookTitle": "Abai Zholy",
+    "copyBarcode": "LIB-000010-02",
+    "borrowedAt": {
+      "$date": "2026-11-21T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-11T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-12-01T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000070"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000e"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200002f"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000019"
+    },
+    "bookTitle": "System Design Interview",
+    "copyBarcode": "LIB-000014-01",
+    "borrowedAt": {
+      "$date": "2026-06-25T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-07-15T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-07-06T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000071"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000002"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000010"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-02",
+    "borrowedAt": {
+      "$date": "2026-08-04T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-24T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-21T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000072"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000b"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000e"
+    },
+    "bookTitle": "Designing Data-Intensive Applications",
+    "copyBarcode": "LIB-000002-05",
+    "borrowedAt": {
+      "$date": "2026-07-05T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-07-25T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-07-23T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000073"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000016"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000b"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-04",
+    "borrowedAt": {
+      "$date": "2026-09-23T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-13T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-29T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000074"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000012"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000010"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-06",
+    "borrowedAt": {
+      "$date": "2026-10-02T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-22T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-17T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000075"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000001"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000b"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-01",
+    "borrowedAt": {
+      "$date": "2026-10-11T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-31T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-10-24T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000076"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000013"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200003a"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001c"
+    },
+    "bookTitle": "Code Complete",
+    "copyBarcode": "LIB-000019-02",
+    "borrowedAt": {
+      "$date": "2026-08-05T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-25T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-08T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000077"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000f"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000032"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000e"
+    },
+    "bookTitle": "Structure and Interpretation",
+    "copyBarcode": "LIB-000015-02",
+    "borrowedAt": {
+      "$date": "2026-12-01T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-21T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-12-10T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000078"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000010"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000015"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-04",
+    "borrowedAt": {
+      "$date": "2026-08-23T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-12T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "overdue",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000079"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000b"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000005"
+    },
+    "bookTitle": "Designing Data-Intensive Applications",
+    "copyBarcode": "LIB-000002-05",
+    "borrowedAt": {
+      "$date": "2026-10-02T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-22T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400007a"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000010"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000034"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000004"
+    },
+    "bookTitle": "Refactoring",
+    "copyBarcode": "LIB-000016-02",
+    "borrowedAt": {
+      "$date": "2026-12-07T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-27T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400007b"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001a"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000017"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-02",
+    "borrowedAt": {
+      "$date": "2026-11-04T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-24T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400007c"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001d"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000e"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-05",
+    "borrowedAt": {
+      "$date": "2026-11-21T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-11T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400007d"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000014"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200003b"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000f"
+    },
+    "bookTitle": "Computer Organization and Design",
+    "copyBarcode": "LIB-000020-01",
+    "borrowedAt": {
+      "$date": "2026-11-14T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-04T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400007e"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000e"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000030"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001e"
+    },
+    "bookTitle": "System Design Interview",
+    "copyBarcode": "LIB-000014-02",
+    "borrowedAt": {
+      "$date": "2026-10-01T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-21T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400007f"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000009"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000026"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001b"
+    },
+    "bookTitle": "Computer Networks",
+    "copyBarcode": "LIB-000009-02",
+    "borrowedAt": {
+      "$date": "2026-08-13T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-02T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000080"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000b"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000005"
+    },
+    "bookTitle": "Designing Data-Intensive Applications",
+    "copyBarcode": "LIB-000002-05",
+    "borrowedAt": {
+      "$date": "2026-09-07T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-27T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-09-16T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000081"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001a"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001c"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-02",
+    "borrowedAt": {
+      "$date": "2026-11-27T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-17T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-12-08T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000082"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000011"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000009"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-05",
+    "borrowedAt": {
+      "$date": "2026-12-14T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2027-01-03T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000083"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000a"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000028"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001c"
+    },
+    "bookTitle": "Abai Zholy",
+    "copyBarcode": "LIB-000010-02",
+    "borrowedAt": {
+      "$date": "2026-11-06T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-26T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000084"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001b"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000b"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-03",
+    "borrowedAt": {
+      "$date": "2026-07-26T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-15T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000085"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000015"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001c"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-03",
+    "borrowedAt": {
+      "$date": "2026-10-27T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-16T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000086"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000a"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000008"
+    },
+    "bookTitle": "Designing Data-Intensive Applications",
+    "copyBarcode": "LIB-000002-04",
+    "borrowedAt": {
+      "$date": "2026-08-31T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-20T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000087"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000010"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000017"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-04",
+    "borrowedAt": {
+      "$date": "2026-09-08T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-28T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000088"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000014"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200003b"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000010"
+    },
+    "bookTitle": "Computer Organization and Design",
+    "copyBarcode": "LIB-000020-01",
+    "borrowedAt": {
+      "$date": "2026-12-05T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-25T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-12-12T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000089"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000013"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200003a"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001c"
+    },
+    "bookTitle": "Code Complete",
+    "copyBarcode": "LIB-000019-02",
+    "borrowedAt": {
+      "$date": "2026-11-19T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-09T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400008a"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000004"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000001"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-04",
+    "borrowedAt": {
+      "$date": "2026-11-08T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-28T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400008b"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000f"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000031"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000003"
+    },
+    "bookTitle": "Structure and Interpretation",
+    "copyBarcode": "LIB-000015-01",
+    "borrowedAt": {
+      "$date": "2026-08-16T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-05T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400008c"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000012"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000d"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-06",
+    "borrowedAt": {
+      "$date": "2026-07-01T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-07-21T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400008d"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000f"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000032"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000b"
+    },
+    "bookTitle": "Structure and Interpretation",
+    "copyBarcode": "LIB-000015-02",
+    "borrowedAt": {
+      "$date": "2026-07-07T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-07-27T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400008e"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000010"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000034"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001c"
+    },
+    "bookTitle": "Refactoring",
+    "copyBarcode": "LIB-000016-02",
+    "borrowedAt": {
+      "$date": "2026-07-29T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-18T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-08-02T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40400008f"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000006"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000016"
+    },
+    "bookTitle": "Clean Code",
+    "copyBarcode": "LIB-000001-06",
+    "borrowedAt": {
+      "$date": "2026-10-02T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-22T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000090"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000a"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000028"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000004"
+    },
+    "bookTitle": "Abai Zholy",
+    "copyBarcode": "LIB-000010-02",
+    "borrowedAt": {
+      "$date": "2026-07-05T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-07-25T10:00:00Z"
+    },
+    "returnedAt": {
+      "$date": "2026-07-11T10:00:00Z"
+    },
+    "status": "returned",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000091"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000009"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300001d"
+    },
+    "bookTitle": "Designing Data-Intensive Applications",
+    "copyBarcode": "LIB-000002-03",
+    "borrowedAt": {
+      "$date": "2026-12-07T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-27T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000092"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200000d"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d40300000a"
+    },
+    "bookTitle": "Introduction to Algorithms",
+    "copyBarcode": "LIB-000003-01",
+    "borrowedAt": {
+      "$date": "2026-09-14T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-04T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000093"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000014"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000011"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-02",
+    "borrowedAt": {
+      "$date": "2026-08-31T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-20T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 1
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000094"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000008"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000023"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000006"
+    },
+    "bookTitle": "Operating Systems: Three Easy Pieces",
+    "copyBarcode": "LIB-000008-01",
+    "borrowedAt": {
+      "$date": "2026-10-31T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-20T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000095"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d40200001c"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000014"
+    },
+    "bookTitle": "MongoDB: The Definitive Guide",
+    "copyBarcode": "LIB-000005-04",
+    "borrowedAt": {
+      "$date": "2026-06-23T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-07-13T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d404000096"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "copyId": {
+      "$oid": "6720f3b891b2c3d402000017"
+    },
+    "memberId": {
+      "$oid": "6720f3b891b2c3d403000005"
+    },
+    "bookTitle": "The Pragmatic Programmer",
+    "copyBarcode": "LIB-000004-05",
+    "borrowedAt": {
+      "$date": "2026-10-16T10:00:00Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-05T10:00:00Z"
+    },
+    "returnedAt": null,
+    "status": "active",
+    "renewals": 0
+  }
+]

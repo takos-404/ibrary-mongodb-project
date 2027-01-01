@@ -1,0 +1,522 @@
+[
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "isbn": "978-0132300001",
+    "title": "Clean Code",
+    "authors": [
+      {
+        "name": "Robert C. Martin"
+      }
+    ],
+    "categories": [
+      "Software Engineering"
+    ],
+    "publisher": "Prentice Hall",
+    "publishedYear": 2008,
+    "language": "en",
+    "totalCopies": 6,
+    "availableCount": 4,
+    "createdAt": {
+      "$date": "2026-04-02T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-14T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "isbn": "978-0132300002",
+    "title": "Designing Data-Intensive Applications",
+    "authors": [
+      {
+        "name": "Martin Kleppmann"
+      }
+    ],
+    "categories": [
+      "Databases"
+    ],
+    "publisher": "O'Reilly",
+    "publishedYear": 2017,
+    "language": "en",
+    "totalCopies": 6,
+    "availableCount": 3,
+    "createdAt": {
+      "$date": "2026-04-12T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-17T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "isbn": "978-0132300003",
+    "title": "Introduction to Algorithms",
+    "authors": [
+      {
+        "name": "Thomas H. Cormen"
+      }
+    ],
+    "categories": [
+      "Algorithms"
+    ],
+    "publisher": "MIT Press",
+    "publishedYear": 2022,
+    "language": "en",
+    "totalCopies": 6,
+    "availableCount": 2,
+    "createdAt": {
+      "$date": "2026-05-26T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-11T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "isbn": "978-0132300004",
+    "title": "The Pragmatic Programmer",
+    "authors": [
+      {
+        "name": "Andrew Hunt"
+      }
+    ],
+    "categories": [
+      "Software Engineering"
+    ],
+    "publisher": "Addison-Wesley",
+    "publishedYear": 2019,
+    "language": "en",
+    "totalCopies": 6,
+    "availableCount": 3,
+    "createdAt": {
+      "$date": "2025-11-27T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "isbn": "978-0132300005",
+    "title": "MongoDB: The Definitive Guide",
+    "authors": [
+      {
+        "name": "Shannon Bradshaw"
+      }
+    ],
+    "categories": [
+      "Databases"
+    ],
+    "publisher": "O'Reilly",
+    "publishedYear": 2019,
+    "language": "en",
+    "totalCopies": 6,
+    "availableCount": 2,
+    "createdAt": {
+      "$date": "2025-12-30T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-11T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d401000006"
+    },
+    "isbn": "978-0132300006",
+    "title": "Database Internals",
+    "authors": [
+      {
+        "name": "Alex Petrov"
+      }
+    ],
+    "categories": [
+      "Databases"
+    ],
+    "publisher": "O'Reilly",
+    "publishedYear": 2019,
+    "language": "en",
+    "totalCopies": 2,
+    "availableCount": 2,
+    "createdAt": {
+      "$date": "2025-11-16T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-03T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d401000007"
+    },
+    "isbn": "978-0132300007",
+    "title": "Clean Architecture",
+    "authors": [
+      {
+        "name": "Robert C. Martin"
+      }
+    ],
+    "categories": [
+      "Software Engineering"
+    ],
+    "publisher": "Prentice Hall",
+    "publishedYear": 2017,
+    "language": "en",
+    "totalCopies": 2,
+    "availableCount": 2,
+    "createdAt": {
+      "$date": "2025-11-29T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-15T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d401000008"
+    },
+    "isbn": "978-0132300008",
+    "title": "Operating Systems: Three Easy Pieces",
+    "authors": [
+      {
+        "name": "Remzi Arpaci-Dusseau"
+      }
+    ],
+    "categories": [
+      "Systems"
+    ],
+    "publisher": "Arpaci-Dusseau",
+    "publishedYear": 2018,
+    "language": "en",
+    "totalCopies": 2,
+    "availableCount": 1,
+    "createdAt": {
+      "$date": "2026-04-23T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-30T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d401000009"
+    },
+    "isbn": "978-0132300009",
+    "title": "Computer Networks",
+    "authors": [
+      {
+        "name": "Andrew Tanenbaum"
+      }
+    ],
+    "categories": [
+      "Networking"
+    ],
+    "publisher": "Pearson",
+    "publishedYear": 2021,
+    "language": "en",
+    "totalCopies": 2,
+    "availableCount": 1,
+    "createdAt": {
+      "$date": "2025-11-16T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-04T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40100000a"
+    },
+    "isbn": "978-0132300010",
+    "title": "Abai Zholy",
+    "authors": [
+      {
+        "name": "Mukhtar Auezov"
+      }
+    ],
+    "categories": [
+      "Literature"
+    ],
+    "publisher": "Almaty",
+    "publishedYear": 1942,
+    "language": "kk",
+    "totalCopies": 2,
+    "availableCount": 1,
+    "createdAt": {
+      "$date": "2026-05-01T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-04T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40100000b"
+    },
+    "isbn": "978-0132300011",
+    "title": "Grokking Algorithms",
+    "authors": [
+      {
+        "name": "Aditya Bhargava"
+      }
+    ],
+    "categories": [
+      "Algorithms"
+    ],
+    "publisher": "Manning",
+    "publishedYear": 2022,
+    "language": "ru",
+    "totalCopies": 2,
+    "availableCount": 2,
+    "createdAt": {
+      "$date": "2025-11-05T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40100000c"
+    },
+    "isbn": "978-0132300012",
+    "title": "Effective Java",
+    "authors": [
+      {
+        "name": "Joshua Bloch"
+      }
+    ],
+    "categories": [
+      "Programming"
+    ],
+    "publisher": "Addison-Wesley",
+    "publishedYear": 2018,
+    "language": "en",
+    "totalCopies": 2,
+    "availableCount": 2,
+    "createdAt": {
+      "$date": "2025-12-19T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-16T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40100000d"
+    },
+    "isbn": "978-0132300013",
+    "title": "Learning Go",
+    "authors": [
+      {
+        "name": "Jon Bodner"
+      }
+    ],
+    "categories": [
+      "Programming"
+    ],
+    "publisher": "O'Reilly",
+    "publishedYear": 2024,
+    "language": "en",
+    "totalCopies": 2,
+    "availableCount": 2,
+    "createdAt": {
+      "$date": "2025-10-07T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-21T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40100000e"
+    },
+    "isbn": "978-0132300014",
+    "title": "System Design Interview",
+    "authors": [
+      {
+        "name": "Alex Xu"
+      }
+    ],
+    "categories": [
+      "Software Engineering"
+    ],
+    "publisher": "ByteByteGo",
+    "publishedYear": 2020,
+    "language": "en",
+    "totalCopies": 2,
+    "availableCount": 1,
+    "createdAt": {
+      "$date": "2025-08-15T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40100000f"
+    },
+    "isbn": "978-0132300015",
+    "title": "Structure and Interpretation",
+    "authors": [
+      {
+        "name": "Harold Abelson"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "publisher": "MIT Press",
+    "publishedYear": 1996,
+    "language": "en",
+    "totalCopies": 2,
+    "availableCount": 0,
+    "createdAt": {
+      "$date": "2025-11-06T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-29T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d401000010"
+    },
+    "isbn": "978-0132300016",
+    "title": "Refactoring",
+    "authors": [
+      {
+        "name": "Martin Fowler"
+      }
+    ],
+    "categories": [
+      "Software Engineering"
+    ],
+    "publisher": "Addison-Wesley",
+    "publishedYear": 2018,
+    "language": "en",
+    "totalCopies": 2,
+    "availableCount": 1,
+    "createdAt": {
+      "$date": "2026-04-13T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d401000011"
+    },
+    "isbn": "978-0132300017",
+    "title": "Artificial Intelligence: A Modern Approach",
+    "authors": [
+      {
+        "name": "Stuart Russell"
+      }
+    ],
+    "categories": [
+      "AI"
+    ],
+    "publisher": "Pearson",
+    "publishedYear": 2020,
+    "language": "en",
+    "totalCopies": 2,
+    "availableCount": 2,
+    "createdAt": {
+      "$date": "2026-03-09T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d401000012"
+    },
+    "isbn": "978-0132300018",
+    "title": "Deep Learning",
+    "authors": [
+      {
+        "name": "Ian Goodfellow"
+      }
+    ],
+    "categories": [
+      "AI"
+    ],
+    "publisher": "MIT Press",
+    "publishedYear": 2016,
+    "language": "en",
+    "totalCopies": 2,
+    "availableCount": 2,
+    "createdAt": {
+      "$date": "2025-10-02T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-21T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d401000013"
+    },
+    "isbn": "978-0132300019",
+    "title": "Code Complete",
+    "authors": [
+      {
+        "name": "Steve McConnell"
+      }
+    ],
+    "categories": [
+      "Software Engineering"
+    ],
+    "publisher": "Microsoft Press",
+    "publishedYear": 2004,
+    "language": "en",
+    "totalCopies": 2,
+    "availableCount": 1,
+    "createdAt": {
+      "$date": "2026-04-01T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-05T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d401000014"
+    },
+    "isbn": "978-0132300020",
+    "title": "Computer Organization and Design",
+    "authors": [
+      {
+        "name": "David Patterson"
+      }
+    ],
+    "categories": [
+      "Hardware"
+    ],
+    "publisher": "Morgan Kaufmann",
+    "publishedYear": 2020,
+    "language": "en",
+    "totalCopies": 2,
+    "availableCount": 1,
+    "createdAt": {
+      "$date": "2025-10-19T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-16T10:00:00Z"
+    }
+  }
+]

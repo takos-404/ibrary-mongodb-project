@@ -1,0 +1,1082 @@
+[
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000001"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "barcode": "LIB-000001-01",
+    "status": "available",
+    "condition": "new",
+    "location": "Shelf B-2",
+    "acquiredAt": {
+      "$date": "2026-04-07T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-21T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000002"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "barcode": "LIB-000001-02",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf B-2",
+    "acquiredAt": {
+      "$date": "2026-04-07T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-07T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000003"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "barcode": "LIB-000001-03",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf B-2",
+    "acquiredAt": {
+      "$date": "2026-04-07T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-10T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000004"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "barcode": "LIB-000001-04",
+    "status": "on_loan",
+    "condition": "new",
+    "location": "Shelf B-2",
+    "acquiredAt": {
+      "$date": "2026-04-07T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-23T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000005"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "barcode": "LIB-000001-05",
+    "status": "available",
+    "condition": "new",
+    "location": "Shelf B-2",
+    "acquiredAt": {
+      "$date": "2026-04-07T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000006"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000001"
+    },
+    "barcode": "LIB-000001-06",
+    "status": "on_loan",
+    "condition": "fair",
+    "location": "Shelf B-2",
+    "acquiredAt": {
+      "$date": "2026-04-07T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-13T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000007"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "barcode": "LIB-000002-01",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf C-3",
+    "acquiredAt": {
+      "$date": "2026-04-17T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-07T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000008"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "barcode": "LIB-000002-02",
+    "status": "available",
+    "condition": "new",
+    "location": "Shelf C-3",
+    "acquiredAt": {
+      "$date": "2026-04-17T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000009"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "barcode": "LIB-000002-03",
+    "status": "on_loan",
+    "condition": "good",
+    "location": "Shelf C-3",
+    "acquiredAt": {
+      "$date": "2026-04-17T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-22T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200000a"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "barcode": "LIB-000002-04",
+    "status": "on_loan",
+    "condition": "fair",
+    "location": "Shelf C-3",
+    "acquiredAt": {
+      "$date": "2026-04-17T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-07T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200000b"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "barcode": "LIB-000002-05",
+    "status": "on_loan",
+    "condition": "fair",
+    "location": "Shelf C-3",
+    "acquiredAt": {
+      "$date": "2026-04-17T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200000c"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000002"
+    },
+    "barcode": "LIB-000002-06",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf C-3",
+    "acquiredAt": {
+      "$date": "2026-04-17T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-19T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200000d"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "barcode": "LIB-000003-01",
+    "status": "on_loan",
+    "condition": "good",
+    "location": "Shelf D-4",
+    "acquiredAt": {
+      "$date": "2026-05-31T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-22T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200000e"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "barcode": "LIB-000003-02",
+    "status": "available",
+    "condition": "fair",
+    "location": "Shelf D-4",
+    "acquiredAt": {
+      "$date": "2026-05-31T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-04T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200000f"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "barcode": "LIB-000003-03",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf D-4",
+    "acquiredAt": {
+      "$date": "2026-05-31T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-10T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000010"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "barcode": "LIB-000003-04",
+    "status": "on_loan",
+    "condition": "good",
+    "location": "Shelf D-4",
+    "acquiredAt": {
+      "$date": "2026-05-31T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000011"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "barcode": "LIB-000003-05",
+    "status": "on_loan",
+    "condition": "good",
+    "location": "Shelf D-4",
+    "acquiredAt": {
+      "$date": "2026-05-31T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-11T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000012"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000003"
+    },
+    "barcode": "LIB-000003-06",
+    "status": "on_loan",
+    "condition": "new",
+    "location": "Shelf D-4",
+    "acquiredAt": {
+      "$date": "2026-05-31T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000013"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "barcode": "LIB-000004-01",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf E-5",
+    "acquiredAt": {
+      "$date": "2025-12-02T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000014"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "barcode": "LIB-000004-02",
+    "status": "on_loan",
+    "condition": "good",
+    "location": "Shelf E-5",
+    "acquiredAt": {
+      "$date": "2025-12-02T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-19T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000015"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "barcode": "LIB-000004-03",
+    "status": "on_loan",
+    "condition": "new",
+    "location": "Shelf E-5",
+    "acquiredAt": {
+      "$date": "2025-12-02T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-21T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000016"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "barcode": "LIB-000004-04",
+    "status": "available",
+    "condition": "fair",
+    "location": "Shelf E-5",
+    "acquiredAt": {
+      "$date": "2025-12-02T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000017"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "barcode": "LIB-000004-05",
+    "status": "on_loan",
+    "condition": "new",
+    "location": "Shelf E-5",
+    "acquiredAt": {
+      "$date": "2025-12-02T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-15T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000018"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000004"
+    },
+    "barcode": "LIB-000004-06",
+    "status": "available",
+    "condition": "fair",
+    "location": "Shelf E-5",
+    "acquiredAt": {
+      "$date": "2025-12-02T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-12T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000019"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "barcode": "LIB-000005-01",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf A-6",
+    "acquiredAt": {
+      "$date": "2026-01-04T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200001a"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "barcode": "LIB-000005-02",
+    "status": "on_loan",
+    "condition": "good",
+    "location": "Shelf A-6",
+    "acquiredAt": {
+      "$date": "2026-01-04T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-22T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200001b"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "barcode": "LIB-000005-03",
+    "status": "on_loan",
+    "condition": "new",
+    "location": "Shelf A-6",
+    "acquiredAt": {
+      "$date": "2026-01-04T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-13T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200001c"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "barcode": "LIB-000005-04",
+    "status": "on_loan",
+    "condition": "good",
+    "location": "Shelf A-6",
+    "acquiredAt": {
+      "$date": "2026-01-04T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200001d"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "barcode": "LIB-000005-05",
+    "status": "on_loan",
+    "condition": "good",
+    "location": "Shelf A-6",
+    "acquiredAt": {
+      "$date": "2026-01-04T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-12T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200001e"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000005"
+    },
+    "barcode": "LIB-000005-06",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf A-6",
+    "acquiredAt": {
+      "$date": "2026-01-04T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-17T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200001f"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000006"
+    },
+    "barcode": "LIB-000006-01",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf B-7",
+    "acquiredAt": {
+      "$date": "2025-11-21T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-30T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000020"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000006"
+    },
+    "barcode": "LIB-000006-02",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf B-7",
+    "acquiredAt": {
+      "$date": "2025-11-21T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-09T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000021"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000007"
+    },
+    "barcode": "LIB-000007-01",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf C-8",
+    "acquiredAt": {
+      "$date": "2025-12-04T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-23T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000022"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000007"
+    },
+    "barcode": "LIB-000007-02",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf C-8",
+    "acquiredAt": {
+      "$date": "2025-12-04T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-22T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000023"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000008"
+    },
+    "barcode": "LIB-000008-01",
+    "status": "on_loan",
+    "condition": "good",
+    "location": "Shelf D-9",
+    "acquiredAt": {
+      "$date": "2026-04-28T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000024"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000008"
+    },
+    "barcode": "LIB-000008-02",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf D-9",
+    "acquiredAt": {
+      "$date": "2026-04-28T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-09T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000025"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000009"
+    },
+    "barcode": "LIB-000009-01",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf E-10",
+    "acquiredAt": {
+      "$date": "2025-11-21T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-15T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000026"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000009"
+    },
+    "barcode": "LIB-000009-02",
+    "status": "on_loan",
+    "condition": "good",
+    "location": "Shelf E-10",
+    "acquiredAt": {
+      "$date": "2025-11-21T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-23T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000027"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000a"
+    },
+    "barcode": "LIB-000010-01",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf A-11",
+    "acquiredAt": {
+      "$date": "2026-05-06T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000028"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000a"
+    },
+    "barcode": "LIB-000010-02",
+    "status": "on_loan",
+    "condition": "new",
+    "location": "Shelf A-11",
+    "acquiredAt": {
+      "$date": "2026-05-06T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-19T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000029"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000b"
+    },
+    "barcode": "LIB-000011-01",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf B-12",
+    "acquiredAt": {
+      "$date": "2025-11-10T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-12T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200002a"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000b"
+    },
+    "barcode": "LIB-000011-02",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf B-12",
+    "acquiredAt": {
+      "$date": "2025-11-10T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-15T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200002b"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000c"
+    },
+    "barcode": "LIB-000012-01",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf C-13",
+    "acquiredAt": {
+      "$date": "2025-12-24T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200002c"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000c"
+    },
+    "barcode": "LIB-000012-02",
+    "status": "available",
+    "condition": "fair",
+    "location": "Shelf C-13",
+    "acquiredAt": {
+      "$date": "2025-12-24T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200002d"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000d"
+    },
+    "barcode": "LIB-000013-01",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf D-14",
+    "acquiredAt": {
+      "$date": "2025-10-12T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-06T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200002e"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000d"
+    },
+    "barcode": "LIB-000013-02",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf D-14",
+    "acquiredAt": {
+      "$date": "2025-10-12T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-07T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200002f"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000e"
+    },
+    "barcode": "LIB-000014-01",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf E-15",
+    "acquiredAt": {
+      "$date": "2025-08-20T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-21T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000030"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000e"
+    },
+    "barcode": "LIB-000014-02",
+    "status": "on_loan",
+    "condition": "fair",
+    "location": "Shelf E-15",
+    "acquiredAt": {
+      "$date": "2025-08-20T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-16T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000031"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000f"
+    },
+    "barcode": "LIB-000015-01",
+    "status": "on_loan",
+    "condition": "good",
+    "location": "Shelf A-16",
+    "acquiredAt": {
+      "$date": "2025-11-11T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-07T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000032"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d40100000f"
+    },
+    "barcode": "LIB-000015-02",
+    "status": "on_loan",
+    "condition": "good",
+    "location": "Shelf A-16",
+    "acquiredAt": {
+      "$date": "2025-11-11T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-28T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000033"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000010"
+    },
+    "barcode": "LIB-000016-01",
+    "status": "available",
+    "condition": "new",
+    "location": "Shelf B-17",
+    "acquiredAt": {
+      "$date": "2026-04-18T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-17T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000034"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000010"
+    },
+    "barcode": "LIB-000016-02",
+    "status": "on_loan",
+    "condition": "new",
+    "location": "Shelf B-17",
+    "acquiredAt": {
+      "$date": "2026-04-18T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-10T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000035"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000011"
+    },
+    "barcode": "LIB-000017-01",
+    "status": "available",
+    "condition": "fair",
+    "location": "Shelf C-18",
+    "acquiredAt": {
+      "$date": "2026-03-14T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000036"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000011"
+    },
+    "barcode": "LIB-000017-02",
+    "status": "available",
+    "condition": "new",
+    "location": "Shelf C-18",
+    "acquiredAt": {
+      "$date": "2026-03-14T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000037"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000012"
+    },
+    "barcode": "LIB-000018-01",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf D-19",
+    "acquiredAt": {
+      "$date": "2025-10-07T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000038"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000012"
+    },
+    "barcode": "LIB-000018-02",
+    "status": "available",
+    "condition": "new",
+    "location": "Shelf D-19",
+    "acquiredAt": {
+      "$date": "2025-10-07T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-23T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d402000039"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000013"
+    },
+    "barcode": "LIB-000019-01",
+    "status": "available",
+    "condition": "good",
+    "location": "Shelf E-20",
+    "acquiredAt": {
+      "$date": "2026-04-06T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200003a"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000013"
+    },
+    "barcode": "LIB-000019-02",
+    "status": "on_loan",
+    "condition": "good",
+    "location": "Shelf E-20",
+    "acquiredAt": {
+      "$date": "2026-04-06T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-11T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200003b"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000014"
+    },
+    "barcode": "LIB-000020-01",
+    "status": "on_loan",
+    "condition": "good",
+    "location": "Shelf A-1",
+    "acquiredAt": {
+      "$date": "2025-10-24T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-30T10:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6720f3b891b2c3d40200003c"
+    },
+    "bookId": {
+      "$oid": "6720f3b891b2c3d401000014"
+    },
+    "barcode": "LIB-000020-02",
+    "status": "available",
+    "condition": "new",
+    "location": "Shelf A-1",
+    "acquiredAt": {
+      "$date": "2025-10-24T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-21T10:00:00Z"
+    }
+  }
+]
